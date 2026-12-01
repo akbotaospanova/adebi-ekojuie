@@ -143,14 +143,15 @@
 <script>
 /* 9, 10, 11-сынып: 2-тоқсан сайттары */
 (function(){var C=window.CONFIG;if(!C)return;C.sites=C.sites||[];
-var N=[{grade:9,url:"https://adebiet9synyp2toqsan.vercel.app",note:"2-тоқсан · Қазақ әдебиеті"},
-{grade:10,url:"https://adebiet-10synyp-2toqsan.vercel.app",note:"2-тоқсан · Қазақ әдебиеті"},
-{grade:11,url:"https://adebiet-11synyp-2toqsan.vercel.app",note:"2-тоқсан · Қазақ әдебиеті"}];
+var N=[{grade:9,url:"https://adebiet9synyp2toqsan.vercel.app",note:"Қазақ әдебиеті · 2-тоқсан · сабақтар, ҚМЖ, ойындар"},
+{grade:10,url:"https://adebiet-10synyp-2toqsan.vercel.app",note:"Қазақ әдебиеті · 2-тоқсан · сабақтар, ҚМЖ, ойындар"},
+{grade:11,url:"https://adebiet-11synyp-2toqsan.vercel.app",note:"Қазақ әдебиеті · 2-тоқсан · сабақтар, ҚМЖ, ойындар"}];
 N.forEach(function(n){var o=C.sites.find(function(s){return +s.grade===n.grade});if(o){o.url=n.url;o.note=n.note;}else C.sites.push(n);});
 C.sites.sort(function(a,b){return a.grade-b.grade});})();
 </script>
 <style>
 .sites{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}
+.site.s9{box-shadow:none!important}
 .site.s10{background:linear-gradient(150deg,#db2777,#831843)}
 .site.s11{background:linear-gradient(150deg,#0ea5e9,#1e3a8a)}
 /* ===== Instagram бейнелері ===== */
